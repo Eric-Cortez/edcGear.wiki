@@ -1,5 +1,6 @@
 
 ## 1. Hosting on Heroku
+
 ## 2. New account creation, login, log out, and guest/demo login
 
 • Users can sign up, log in, and log out.
