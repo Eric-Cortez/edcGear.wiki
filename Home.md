@@ -10,7 +10,7 @@ EDCGear is an indirect clone of [instagram](https://www.instagram.com/) with a f
 
 • Detailed description of actions and options available to unauthorized and authorized users of the site.
 
-## [Database Schema](link here)
+## [Database Schema](https://github.com/Eric-Cortez/edcGear/wiki/Database-Schema)
 
 • Visual representation of the tables within the database.
 
