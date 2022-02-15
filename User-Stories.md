@@ -194,90 +194,52 @@ As an authorized user, I want to be able to create new posts, edit my posts, and
 
 ***
 
-## User Story 7: Products for Unauthorized Users
+## User Story 7: Authorized User Comments 
 
-As an unauthorized user, I should not be unable to post new products, edit any posted products, or delete any posted products. I will, however, have the option to add posted products to my shopping cart.
+As an authorized user, I should be able to leave a comment on a post, or edit/delete any comment that I have made on any post, so that I can interact with other users' on EDCGear.
 
-* Unauthorized users will not have permissions to post, edit, or delete products but they will be able to add products to their shopping carts.
-
-### Unauthorized User Products Criteria
-
-1. **Given** that I'm an unathorized user...
-
-* **When** I'm on the `/products/:productId` route I will be able to view all the details for the posted product and be able to add the product to my shopping cart.
-
-***
-
-## User Story 8: Authorized User Reviews
-
-As an authorized user, I should be able to leave a review on any posted product that I have purchased, or edit/delete any reviews that I have made on any posted product, so that I can interact with other users' content and provide insight to other customers.
-
-### Authorized User Reviews Criteria
+### Authorized User Comment Criteria
 
 1. **Given** that I'm an authorized user...
-* **When** I'm on a `/products/:productId` route,
-  * **Then** there will be a list of reviews made under that specific product.
-  * **Then** there will be an option to add more reviews without causing a refresh/redirect.
+* **When** I'm on a `/post/:postId` route,
+  * **Then** there will be a list of comments made under that specific post.
+  * **Then** there will be an option to add more comments without causing a refresh/redirect.
 
-* **When** I'm on a `/products/:productId` route and there is a review that I have previously made,
-  * **Then** there will be an option to edit my review without causing a refresh/redirect.
-  * **Then** there will be an option to delete my review without causing a refresh/redirect.
-
-***
-
-## User Story 9: Unauthorized User Reviews
-
-As an unauthorized user, I should not be able to create new reviews, edit any existing reviews, or delete any existing reviews.
-
-* Unauthorized users will not have permissions to create, edit, or delete reviews.
-
-### Unauthorized User Reviews Criteria
-
-1. **Given** that I'm an unauthorized user...
-
-* **When** I'm on the `/products/:productId` route,
-  * **Then** there will be a list of posted reviews made by authorized users under that specific product.
+* **When** I'm on a `/post/:postId` route and there is a comment that I have previously made,
+  * **Then** there will be an option to edit my comment without causing a refresh/redirect.
+  * **Then** there will be an option to delete my comment without causing a refresh/redirect.
 
 *** 
 
-## User Story 10: Search
+## User Story 9: Search
 
-As an unauthorized or authorized user, I will be able to utilize the search bar within the navigation to locate products associated with my search query.
+As an authorized user, I will be able to utilize the search bar within the navigation to locate posts associated with my search query.
 
-* Users will be redirected to `/search/:searchQuery` after submitting a search query within the site that lists products associated with their query 
+* Users will be redirected to `/search/:searchQuery` after submitting a search query within the site that lists posts associated with their query 
 
 ### User Search Criteria
 
-1. **Given** that I'm a user...
+1. **Given** that I'm a logged in user...
 
 * **When** I'm on the `/search/:searchQuery` route,
-  * **Then** there will be a list of products associated to my query made by authorized users.
+  * **Then** there will be a list of posts associated to the query made by authorized users.
 
 *** 
 
-## User Story 11: Shopping Cart
+## User Story 11: Likes 
 
-As an unauthorized or authorized user, I will be able to add posted products to my shopping cart from the `/products/productId` route.
+As an authorized user, I will be able to add likes to post from the `/products/productId` route. (backend route `/like`)
 
-* Users will be redirected to `/shoppingCart` after clicking on the cart icon in the navigation bar that will display all products added to the shopping cart by the current session user 
+* The `/products/productId` will be updated to display the like without the need to be redirec
 
-### Authorized User Shopping Cart Criteria
+### Authorized User Comment Criteria
 
 1. **Given** that I'm an authorized user...
+* **When** I'm on a `/post/:postId` route,
+  * **Then** there will be a list of comments made under that specific post.
+  * **Then** there will be an option to add more comments without causing a refresh/redirect.
 
-* **When** I'm on the `/shoppingCart` route,
-  * **Then** there will be a list of products that I added to my cart.
-  * **Then** I will have the option to Checkout and upon clicking it I will be redirected to the `shoppingCart/checkout` route where I will confirm my payment and submit my purchase
+* **When** I'm on a `/post/:postId` route and there is a comment that I have previously made,
+  * **Then** there will be an option to edit my comment without causing a refresh/redirect.
+  * **Then** there will be an option to delete my comment without causing a refresh/redirect.
 
-*** 
-
-### Unauthorized User Shopping Cart Criteria
-
-1. **Given** that I'm an unauthorized user...
-
-* **When** I'm on the `/shoppingCart` route,
-  * **Then** there will be a list of products that I added to my cart.
-  * **Then** I will have the option to Checkout and upon clicking it I will be redirected to the `/signup` route where I will be asked to sign up to the website so that I can create an account and make purchases
-  * **Then** After signing up, my shopping cart data will persist and I will be able to move forward with my purchase as an authorized user
-
-*** 
