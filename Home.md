@@ -14,7 +14,7 @@ EDCGear is an indirect clone of [instagram](https://www.instagram.com/) with a f
 
 • Detailed description of actions and options available to unauthorized and authorized users of the site.
 
-## [Redux State Shape](link here)
+## [Redux State Shape](https://github.com/Eric-Cortez/edcGear/wiki/Redux-State-Shape)
 
 • Code snippets representing the Redux slices of state.
 
