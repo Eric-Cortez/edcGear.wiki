@@ -14,7 +14,7 @@
 
 • Logged out users will not be able to view posts or comments and are directed to the login/signup page.
 
-## 3. Create posts 
+## 3. Posts 
 
 • Logged in users can create a post with a photo and description.
 
