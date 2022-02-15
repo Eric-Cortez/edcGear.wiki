@@ -44,16 +44,16 @@
 #### Bonus Features -- The features listed below ay or may not be present in production
 
 
-##6 Search(Bonus)
+## 6 Search(Bonus)
 
 • Logged in users can use the search bar to find friends or posts related to their search query
 
-##7 Likes(Bonus)
+## 7 Likes(Bonus)
 
 •  Logged in users can "like" posts and comments 
 
 •  The like count will be displayed for each post and comment 
 
-##8 Followers(Bonus)
+## 8 Followers(Bonus)
 
 • logged-in users will be able to follow other users. 
