@@ -11,7 +11,7 @@
 | hashedPassword | VARCHAR       | NOT NULL         |
 | createdAt      | TIMESTAMP     | NOT NULL         |
 | updatedAt      | TIMESTAMP     | NOT NULL         |
-* user_id references users
+
 
 ## Posts
 
