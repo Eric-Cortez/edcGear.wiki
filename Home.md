@@ -2,6 +2,11 @@
 
 EDCGear is an indirect clone of [instagram](https://www.instagram.com/) with a focus on EDC(every day carry) gear.
 
+
+## [Backend Routes](https://github.com/Eric-Cortez/edcGear/wiki/Backend-Routes)
+
+* List of backend routed for two CRUD features(Auth, Post, and Comments). 
+
 ## [Database Schema](https://github.com/Eric-Cortez/edcGear/wiki/Database-Schema)
 
 * Visual representation of the tables within the database.
@@ -12,7 +17,7 @@ EDCGear is an indirect clone of [instagram](https://www.instagram.com/) with a f
 
 ## [Fronend Routes](https://github.com/Eric-Cortez/edcGear/wiki/Frontend-Routes)
 
-* List of frontend routed for two CRUD features(Post and Comments). 
+* List of frontend routed for two CRUD features(Auth, Post, and Comments). 
 
 ## [User Stories](https://github.com/Eric-Cortez/edcGear/wiki/User-Stories)
 
