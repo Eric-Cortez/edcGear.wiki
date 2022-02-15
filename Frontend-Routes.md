@@ -4,25 +4,51 @@
 #### Login 
 * `/ ` 
 * Redirected to `/login`
-  * Login form  
-  * Sign up form  
+  * Login form - Redirect to `/`
+  * Sign up form button - Redirect to `/signup`
 
-#### Login 
+#### Sign up 
 * `/signup`
+  * Sign up form  
 
 
 ## Authorized user: 
-#### 
+#### Login 
 * `/` 
--  Redirects to home 
-- MainPostThread 
+  * Redirects to home 
+  * View all posts 
 
 
-* User profile page 
- - /users/:userId
+#### User profile page 
+ * `/users/:userId`
 	*  User profile image and info 
 	*  Users posts 
 
-Posts: 
+#### Posts: 
 
-- `/posts` 
+* `/posts`  
+  * Create a new post 
+
+* `/post/:postId` 
+  * View a specific post 
+
+* `/post/:postId/edit`
+  * Edit a specific post
+
+* `/post/:postId/delete`
+  * Delete a specific post 
+
+#### Comments: 
+
+* `/posts/:postId/comment`  
+  * Create a new comment 
+
+* `/comment/:commentId` 
+  * View a specific comment  
+
+* `/comment/:commentId/edit` 
+  * Edit a specific comment
+
+* `/comment/:commentId/delete` 
+  * Delete a specific comment 
+
