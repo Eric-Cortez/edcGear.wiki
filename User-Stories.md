@@ -152,7 +152,7 @@ As an authorized user, I want to be able to create new posts, edit my posts, and
 * User will be able to edit published post via `/post/:postId/edit` route.
 * User will be able to delete published post via `/products/:productId/delete` route.
 
-### Products Criteria
+### Post Criteria
 
 1. **Given** that I'm a user...
 (bonus)* **When** I'm on the `/user/:userId` route,
@@ -168,14 +168,14 @@ As an authorized user, I want to be able to create new posts, edit my posts, and
 * **When** I click the `edit` button for a post,
   * **Then** I will be redirected to the `/post/:postId/edit` route.
 
-* **When** I click the `delete` button for a product,
+* **When** I click the `delete` button for a post,
   * **Then** the selected post will be deleted, and the contents of the `/` route will refresh.
 
 * **When** I'm on the `/post/new` route,
   * **Then** I will see a form that will receive information related to the post I am posting. This will include an `image URL` input, `caption` textarea, and a `submit` button that I can click to submit the post.
 
 * **When** I try to submit the `new` form with missing image URL,
-  * **Then** I will see an error message stating `Please provide an image for your product`.
+  * **Then** I will see an error message stating `Please provide an image for your post`.
 
 * **When** I try to submit the `new` form with a missing product caption,
   * **Then** I will see an error message stating `Please provide a caption for your post`.
@@ -188,9 +188,6 @@ As an authorized user, I want to be able to create new posts, edit my posts, and
 
 * **When** I delete the `image URL` and try to submit the `edit` form with missing content,
   * **Then** I will see an error message stating `Please provide an image for your post`.
-
-* **When** I delete the `caption` and try to submit the `edit` form with missing content,
-  * **Then** I will see an error message stating `Please provide a caption for your post`.
 
 * **When** I successfully submit the `edit` form with the requisite data,
   * **Then** I will be redirected to the `/products/:productId` route showing the successfully edited story.
