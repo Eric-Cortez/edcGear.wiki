@@ -178,7 +178,7 @@ As an authorized user, I want to be able to create new posts, edit my posts, and
   * **Then** I will see an error message stating `Please provide an image for your post`.
 
 * **When** I try to submit the `new` form with a missing product caption,
-  * **Then** I will see an error message stating `Please provide a caption for your post`.
+  * **Then** I will see the post will successfully be created as a caption is not required.
 
 * **When** I successfully submit the `new` form with the requisite data,
   * **Then** I will be redirected to the `/` route showing the newly created post.
@@ -190,7 +190,7 @@ As an authorized user, I want to be able to create new posts, edit my posts, and
   * **Then** I will see an error message stating `Please provide an image for your post`.
 
 * **When** I successfully submit the `edit` form with the requisite data,
-  * **Then** I will be redirected to the `/products/:productId` route showing the successfully edited story.
+  * **Then** I will be redirected to the `/` route showing the successfully edited story.
 
 ***
 
