@@ -1,4 +1,4 @@
-# Wire Frames
+# Wireframes
 
 ## Login page
 ![Login-page](https://user-images.githubusercontent.com/80999718/154130272-3c1fd1ff-41ae-4fdd-8d8e-0cc9d73bb6d1.png)
