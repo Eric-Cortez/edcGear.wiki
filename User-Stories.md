@@ -36,7 +36,22 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 ***
 
-## User Story 2: Logout
+
+
+## User Story 2: Demo 
+
+As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in
+
+
+### Demo Criteria
+
+1. **Given** that I'm a logged-out  user...
+* **When**  I'm on either the /signup or /login pages
+   * **Then** I can click on a Demo User button to log me in and allow me access as a user to give me access to all CRUD functions
+           * So that I can test the site's features and functionality without needing to stop and enter credentials
+
+
+## User Story 3: Logout
 
 As an authorized user, I want to be able to logout of the website via a button, so that I can close my session.
 
@@ -55,7 +70,7 @@ As an authorized user, I want to be able to logout of the website via a button, 
 
 ***
 
-## User Story 3: Sign Up
+## User Story 4: Sign Up
 
 As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access the EDCGear website.
 
@@ -93,7 +108,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 
 ***
 
-## User Story 4: Login Page for Unauthorized Users
+## User Story 5: Login Page for Unauthorized Users
 
 As an unauthorized user, I will not be able to access the home page of EDCGear, or any posts and/or comments.
 
@@ -118,7 +133,7 @@ As an unauthorized user, I will not be able to access the home page of EDCGear, 
 
 ***
 
-## User Story 5: Home Page for Authorized Users
+## User Story 6: Home Page for Authorized Users
 
 As an authorized user, I want to be able to access the home page of EDCGear, so that I can see the thread of posts and comments.
 
@@ -143,7 +158,7 @@ As an authorized user, I want to be able to access the home page of EDCGear, so 
 
 ***
 
-## User Story 6: Posts for Authorized Users
+## User Story 7: Posts for Authorized Users
 
 As an authorized user, I want to be able to create new posts, edit my posts, and delete posts.
 
@@ -211,7 +226,7 @@ As an authorized user, I should be able to leave a comment on a post, or edit/de
 
 *** 
 
-## User Story 9: Search
+## User Story 8: Search
 
 As an authorized user, I will be able to utilize the search bar within the navigation to locate posts associated with my search query.
 
@@ -228,7 +243,7 @@ As an authorized user, I will be able to utilize the search bar within the navig
 
 ### Bonus - The user stories listed below may or may not be in production 
 
-## User Story 11: Likes(Bonus)
+## User Story 9: Likes(Bonus)
 
 As an authorized user, I will be able to add likes to post from the `/post/postId` route. (backend route `/like`)
 
@@ -244,7 +259,7 @@ As an authorized user, I will be able to add likes to post from the `/post/postI
 * **When** I'm on a `/post/:postId` route and there is a like that I have previously made,
   * **Then** there will be an option to delete/unlike a post without causing a refresh/redirect.
 
-## User Story 11: Followers(Bonus)
+## User Story 10: Followers(Bonus)
 
 As an authorized user, I will be able to follow a user from the `/users/:userId` route. 
 
