@@ -6,5 +6,5 @@
 ## Home page 
 ![Home-page](https://user-images.githubusercontent.com/80999718/154130263-e5fbdf91-aa6a-4955-ab23-480529195b89.png)
 
-## profile page (bonus) 
+## Profile page (Bonus) 
 ![user-profile](https://user-images.githubusercontent.com/80999718/154130281-a226a1ec-e8df-466e-bcf6-a0300957a4ea.png)
