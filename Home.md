@@ -18,4 +18,4 @@ EDCGear is an indirect clone of [instagram](https://www.instagram.com/) with a f
 
 • Code snippets representing the Redux slices of state.
 
-## [README](link here)
+## [README](https://github.com/Eric-Cortez/edcGear/blob/main/README.md)
