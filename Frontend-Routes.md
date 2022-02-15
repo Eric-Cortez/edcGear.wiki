@@ -1,17 +1,18 @@
 # Frontend Routes 
 
 ## Unauthorized users: 
-
-###Login 
+#### Login 
 * `/ ` 
-#### Redirected to `/login`
+* Redirected to `/login`
   * Login form  
-  *  Sign up form 
+  * Sign up form  
 
+#### Login 
 * `/signup`
 
 
-## Authorized user:
+## Authorized user: 
+#### 
 * `/` 
 -  Redirects to home 
 - MainPostThread 
