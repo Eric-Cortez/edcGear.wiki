@@ -20,7 +20,7 @@
 | id          | INTEGER      | PK, NOT NULL  |
 | userId      | INTEGER      | NOT NULL      |
 | imageUrl    | VARCHAR(255) | NOT NULL      |
-| body        | TEXT         | NOT NULL      |
+| body        | TEXT         |               |
 | createAt    | TIMESTAMP    | NOT NULL      |
 | updatedAt   | TIMESTAMP    | NOT NULL      |
 * userId references users
