@@ -6,7 +6,7 @@ EDCGear is an indirect clone of [instagram](https://www.instagram.com/) with a f
 
 • List of features for EDCGear, including full C.R.U.D. operations and potential "bonus" features.
 
-## [User Stories](link here)
+## [User Stories](https://github.com/Eric-Cortez/edcGear/wiki/User-Stories)
 
 • Detailed description of actions and options available to unauthorized and authorized users of the site.
 
