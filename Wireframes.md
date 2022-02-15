@@ -6,7 +6,7 @@
 ## Home page 
 ![Home-page](https://user-images.githubusercontent.com/80999718/154130263-e5fbdf91-aa6a-4955-ab23-480529195b89.png)
 
-## Post 
+## Post page
 ![Post-comments](https://user-images.githubusercontent.com/80999718/154131975-b570d48c-9481-49be-ad20-2633078d2af5.png)
 
 ## Profile page (Bonus) 
