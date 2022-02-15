@@ -1,0 +1,21 @@
+## Welcome to the EDCGear wiki!
+
+EDCGear is an indirect clone of [instagram](https://www.instagram.com/) with a focus on EDC(every day carry) gear.
+
+## [Feature List](https://github.com/Eric-Cortez/edcGear.git)
+
+• List of features for EDCGear, including full C.R.U.D. operations and potential "bonus" features.
+
+## [User Stories](link here)
+
+• Detailed description of actions and options available to unauthorized and authorized users of the site.
+
+## [Database Schema](link here)
+
+• Visual representation of the tables within the database.
+
+## [Redux State Shape](link here)
+
+• Code snippets representing the Redux slices of state.
+
+## [README](link here)
