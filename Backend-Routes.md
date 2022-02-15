@@ -2,14 +2,17 @@
 
 ## Unauthorized users: 
 #### Login 
-* `/api/auth/login`
+ * `/api/auth/login`
+  * login as a user 
 
 #### Sign up 
-* `/api/auth/signup`
+ * `/api/auth/signup`
+  * sign up to be a user
 
 ## Authorized user: 
 #### Logout 
-* `/logout` 
+ * `/logout` 
+  * logout of your current session 
 
 #### User profile page 
  * `/api/users/:userId`
@@ -26,7 +29,7 @@
   * Edit a specific post
 
 * `/api/post/:postId/delete`
-  * Delete a specific post 
+   * Delete a specific post 
 
 #### Comments: 
 
