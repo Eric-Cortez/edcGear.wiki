@@ -13,7 +13,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 ### Login Criteria
 
 1. **Given** that I'm a logged-out user...
-  * **When** I and I try to access the `/` route I will be redirected to the `/login` route
+  * **When** I try to access the `/` route I will be redirected to the `/login` route
     * **Then** there will be a login form with an email and password field and a "Login" button to submit the form.
 
   * **When** I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
@@ -99,19 +99,19 @@ As an unauthorized user, I will not be able to access the home page of EDCGear, 
 
 * An unauthorized user cannot access the homepage via the `/` route or any other content unless the user is logged in.
 * If the user tries to access the home route without being logged in they will be redirected to the `/login` to login or signup.
-* User will be able to access footer links to navigate to developer GitHub and LinkedIn.
+* User will be able to access footer links to navigate to developer's GitHub and LinkedIn.
 
 ### Unauthorized Homepage/login Criteria
 
 1. **Given** that I'm an unauthorized user...
   * **When** I'm on the `/login` route
-    * **Then** I will see a login form with a link to the signup form and a footer with links to navigate to the developers GitHub and LinkedIn profile.
+    * **Then** I will see a login form with a link to the signup form and a footer with links to navigate to the developers' GitHub and LinkedIn profile.
 
   * **When** I click any of the footer links,
-    * **Then** I will be redirected to a page displaying developers's GitHub and LinkedIn profile.
+    * **Then** I will be redirected to a page displaying the developer's GitHub and LinkedIn profile.
 
   * **When** I login via the login form and click submit,
-    * **Then** I will be redirected to the `/` route.
+    * **Then** I will be redirected to the `/` home thread route.
 
   * **When** I click on the Sign Up button,
     * **Then** I will be redirected to the `/signup` route to complete a signup form
@@ -130,7 +130,7 @@ As an authorized user, I want to be able to access the home page of EDCGear, so 
 
 1. **Given** that I'm a signed-in user...
   * **When** I'm on the `/` route
-    * **Then** I will see a thread of posts/comments/likes, a navbar with options to sign out, and a footer with links to search developer profiles.
+    * **Then** I will see a thread of posts with comments/likes, a navbar with options to sign out, and a footer with links to search the developer's profiles.
 
   * **When** I click any of the footer links,
     * **Then** I will be redirected to an external page displaying the developer's profiles.
@@ -139,7 +139,7 @@ As an authorized user, I want to be able to access the home page of EDCGear, so 
     * **Then** I will be signed out and redirected to the `/login` route.
 
   * **When** I click on any posts,
-    * **Then** I will be redirected to a page containing the contents and details of that post.
+    * **Then** I will be redirected `/post/:postId` to a page containing the contents and details of that post.
 
 ***
 
@@ -147,10 +147,10 @@ As an authorized user, I want to be able to access the home page of EDCGear, so 
 
 As an authorized user, I want to be able to create new posts, edit my posts, and delete posts.
 
-* User will create new posts via `/post/new` route.
-* User will be able to view all posts they have made via `/user/:userId` route.
-* User will be able to edit published post via `/post/:postId/edit` route.
-* User will be able to delete published post via `/products/:productId/delete` route.
+* User will create new posts via `/posts/new` route.
+* User will be able to view all posts they have made via `/users/:userId` route.
+* User will be able to edit published post via `/post/:postId` route.
+* User will be able to delete published post via `/post/:postId/delete` route.
 
 ### Post Criteria
 
@@ -177,7 +177,7 @@ As an authorized user, I want to be able to create new posts, edit my posts, and
 * **When** I try to submit the `new` form with missing image URL,
   * **Then** I will see an error message stating `Please provide an image for your post`.
 
-* **When** I try to submit the `new` form with a missing product caption,
+* **When** I try to submit the `new` form with a missing post caption,
   * **Then** I will see the post will successfully be created as a caption is not required.
 
 * **When** I successfully submit the `new` form with the requisite data,
