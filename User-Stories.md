@@ -226,20 +226,33 @@ As an authorized user, I will be able to utilize the search bar within the navig
 
 *** 
 
-## User Story 11: Likes 
+### Bonus - The user stories listed below may or may not be in production 
 
-As an authorized user, I will be able to add likes to post from the `/products/productId` route. (backend route `/like`)
+## User Story 11: Likes(Bonus)
 
-* The `/products/productId` will be updated to display the like without the need to be redirec
+As an authorized user, I will be able to add likes to post from the `/post/postId` route. (backend route `/like`)
 
-### Authorized User Comment Criteria
+* The `/post/postId` page will be updated to display the like  without causing a refresh/redirect.
+
+### Authorized User like Criteria
 
 1. **Given** that I'm an authorized user...
 * **When** I'm on a `/post/:postId` route,
-  * **Then** there will be a list of comments made under that specific post.
-  * **Then** there will be an option to add more comments without causing a refresh/redirect.
+  * **Then** there will be a list of posts on `/`.
+  * **Then** there will be an option to add a like to the post without causing a refresh/redirect.
 
-* **When** I'm on a `/post/:postId` route and there is a comment that I have previously made,
-  * **Then** there will be an option to edit my comment without causing a refresh/redirect.
-  * **Then** there will be an option to delete my comment without causing a refresh/redirect.
+* **When** I'm on a `/post/:postId` route and there is a like that I have previously made,
+  * **Then** there will be an option to delete/unlike a post without causing a refresh/redirect.
 
+## User Story 11: Followers(Bonus)
+
+As an authorized user, I will be able to follow a user from the `/users/:userId` route. 
+
+### Authorized User followers Criteria
+
+1. **Given** that I'm an authorized user...
+* **When** I'm on a `/users/:userId` route,
+  * **Then** there will be follow button on the users profile page to create a friend request.
+
+* **When** I'm on a `/users/:userId` route,
+  * **Then** there will be an unfollow button on the users profile page to delete/revoke a friend request.
