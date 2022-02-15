@@ -2,6 +2,10 @@
 
 EDCGear is an indirect clone of [instagram](https://www.instagram.com/) with a focus on EDC(every day carry) gear.
 
+## [Database Schema](https://github.com/Eric-Cortez/edcGear/wiki/Database-Schema)
+
+• Visual representation of the tables within the database.
+
 ## [Feature List](https://github.com/Eric-Cortez/edcGear.git)
 
 • List of features for EDCGear, including full C.R.U.D. operations and potential "bonus" features.
@@ -9,10 +13,6 @@ EDCGear is an indirect clone of [instagram](https://www.instagram.com/) with a f
 ## [User Stories](https://github.com/Eric-Cortez/edcGear/wiki/User-Stories)
 
 • Detailed description of actions and options available to unauthorized and authorized users of the site.
-
-## [Database Schema](https://github.com/Eric-Cortez/edcGear/wiki/Database-Schema)
-
-• Visual representation of the tables within the database.
 
 ## [Redux State Shape](link here)
 
