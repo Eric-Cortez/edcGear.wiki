@@ -10,72 +10,127 @@ const rootReducer = combineReducers({
     likes: likesReducer,
     followers: followersReducer, 
 });
-```
-## When the user navigates to the (Product List page)
+
+## Session 
 ```
 session = {
     user: { id: 1, username: 'J-Smith', firstName: "John", lastName: "Smith", email: 'john@user.io', createdAt: '2022-01-14T01:58:29.457Z', updatedAt: '2022-01-14T01:58:29.457Z' }
 }
-productsList = {
-    products: {
-        "productId1": {
-            productId: 1,
-            userId: 1,
-            categoryId: 1,
-            name: "product-name",
-            imageUrl: "image-url.png",
-            price: 30.99,
-            description: "Game description goes here"
-        },
-        "productId2": {
-            productId: 2,
-            userId: 1,
-            categoryId: 1,
-            name: "product-name",
-            imageUrl: "image-url.png",
-            price: 30.99,
-            description: "Game description goes here"
-        },
-        "productId3": {
-            productId: 2,
-            userId: 1,
-            categoryId: 1,
-            name: "product-name",
-            imageUrl: "image-url.png",
-            price: 30.99,
-            description: "Game description goes here"
-        },
-        productsList: [{...}, {...}, {...}] //["product1", "product2", ect.]
-    },
-```
+``` 
 
-## When the user navigates to the (Shopping Chart)
+## users 
 
 ```
-shoppingCarts = {
-    shoppingCart: {
+users = {
+    users: {
+      1: {
         id: 1,
-        userId: 2,
-        cartItemsId: {
-            "cartItemsId1": { id: 1, productId: 2, quantity: 2},
-            "cartItemsId2": { id: 2, productId: 3, quantity: 2},
-            "cartItemsId3": { id: 3, productId: 8, quantity: 2},
-            cartItemsList: [{...}, {...}, {...}]
-        }
+        username: test1,
+        email: test1@test.com
+        imageUrl: "test.png",
+      },
+      2: {
+        id: 2,
+        username: test2,
+        email: test2@test.com
+        imageUrl: "test.png",
+      },
+
+    },,
+        usersList: [{...}, {...}, {...}] //["user1", "user2", ect.]
     },
 ```
-## When the user navigates to the (Product Detail page w/ Comments/Reviews)
+
+
+## Posts
 ```
-productDetailPage = {
-    product: {
-        "productID1": { productId: 1, userId: 1, categoryId: 1, name: "product-name", imageUrl: "image-url.png", price: 30.99, description: "Game description goes here"},
-        productsList: []
-    },
-    reviews: {
-        "reviewID1": { id: 1, userId: 4, productId: 1, title: "title", content: "content goes here", createdAt: '2022-01-14T01:58:29.457Z', updatedAt: '2022-01-14T01:58:29.457Z'},
-        "reviewID2": { id: 2, userId: 3, productId: 1, title: "title", content: "content goes here", createdAt: '2022-01-14T01:58:29.457Z', updatedAt: '2022-01-14T01:58:29.457Z' },
-        "reviewID3": { id: 3, userId: 2, productId: 1, title: "title", content: "content goes here", createdAt: '2022-01-14T01:58:29.457Z', updatedAt: '2022-01-14T01:58:29.457Z' },
-        "reviewID4": { id: 4, userId: 1, productId: 1, title: "title", content: "content goes here", createdAt: '2022-01-14T01:58:29.457Z', updatedAt: '2022-01-14T01:58:29.457Z' },
-        reviewsList: [{ ...}, { ...}, { ...}]
-    },
+posts = {
+    posts: {
+      1: {
+        id: 1,
+        userId: 10,
+        imageUrl: "test.png",
+        body: "content here",
+        createdAt: Feb 08 06:59:32,
+        updatedAt: Feb 08 06:59:32
+      },
+      2: {
+        id: 2,
+        userId: 5,
+        imageUrl: "test.png",
+        body: "content here",
+        createdAt: Feb 08 06:59:32,
+        updatedAt: Feb 08 06:59:32
+       }
+    },,
+        postList: [{...}, {...}, {...}] //["post1", "post2", ect.]
+    }
 ```
+
+## Comments 
+
+```
+comments = {
+    comments: {
+      1: {
+        id: 1,
+        userId: 10,
+        postId: 1,
+        body: "content here",
+        createdAt: Feb 08 06:59:32,
+        updatedAt: Feb 08 06:59:32
+      },
+      2: {
+        id: 2,
+        userId: 5,
+        postId: 2,
+        body: "content here",
+        createdAt: Feb 08 06:59:32,
+        updatedAt: Feb 08 06:59:32
+       }
+    },,
+        commentList: [{...}, {...}, {...}] //["comment1", "comment2", ect.]
+    }
+```
+
+## Likes 
+
+```
+likes = {
+    likes: {
+      1: {
+        id: 1,
+        userId: 10,
+        postId: 1,
+      },
+      2: {
+        id: 2,
+        userId: 5,
+        postId: 2,
+       }
+    },,
+        likeList: [{...}, {...}, {...}] //["like1", "like2", ect.]
+    }
+```
+
+## Followers 
+
+```
+followers = {
+    followers: {
+      1: {
+        id: 1,
+        userId: 5,
+        followerId: 1,
+      },
+      2: {
+        id: 2,
+        userId: 5,
+        followerId: 2,
+       }
+    },,
+         followerList: [{...}, {...}, {...}] //["follower1", "follower2", ect.]
+    }
+```
+
+
