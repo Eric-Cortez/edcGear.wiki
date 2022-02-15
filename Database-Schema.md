@@ -11,12 +11,54 @@
 | hashedPassword | VARCHAR       | NOT NULL         |
 | createdAt      | TIMESTAMP     | NOT NULL         |
 | updatedAt      | TIMESTAMP     | NOT NULL         |
-
+* user_id references users
 
 ## Posts
 
-## Followers
+| column name | data type    | details       |
+|-------------|--------------|---------------|
+| id          | INTEGER      | PK, NOT NULL  |
+| userId      | INTEGER      | NOT NULL      |
+| imageUrl    | VARCHAR(255) | NOT NULL      |
+| body        | TEXT         | NOT NULL      |
+| createAt    | TIMESTAMP    | NOT NULL      |
+| updatedAt   | TIMESTAMP    | NOT NULL      |
+* userId references users
+
+## Comments 
+
+| column name | data type | details       |
+|-------------|-----------|---------------|
+| id          | INTEGER   | PK, NOT NULL  |
+| userId      | INTEGER   | NOT NULL      |
+| postId      | INTEGER   | NOT NULL      |
+| body        | TEXT      | NOT NULL      |
+| createAt    | TIMESTAMP | NOT NULL      |
+| updatedAt   | TIMESTAMP | NOT NULL      |
+* userId references users
+* postId references posts
 
 ## Likes
 
-## Comments 
+| column name | data type | details       |
+|-------------|-----------|---------------|
+| id          | INTEGER   | PK, NOT NULL  |
+| userId      | INTEGER   | NOT NULL      |
+| postId      | INTEGER   | NOT NULL      |
+| commentId   | INTEGER   | NOT NULL      |
+| createAt    | TIMESTAMP | NOT NULL      |
+| updatedAt   | TIMESTAMP | NOT NULL      |
+* userId references users
+* postId references posts
+* commentId references comments 
+
+## Followers
+| column name | data type | details       |
+|-------------|-----------|---------------|
+| id          | INTEGER   | PK, NOT NULL  |
+| userId      | INTEGER   | NOT NULL      |
+| followerId  | INTEGER   | NOT NULL      |
+| createAt    | TIMESTAMP | NOT NULL      |
+| updatedAt   | TIMESTAMP | NOT NULL      |
+* userId references users
+* followerId references users 
