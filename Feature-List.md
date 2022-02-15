@@ -44,7 +44,7 @@
 #### Bonus Features -- The features listed below ay or may not be present in production
 
 
-## 6 Search(Bonus)
+## 6 Search
 
 • Logged in users can use the search bar to find friends or posts related to their search query
 
