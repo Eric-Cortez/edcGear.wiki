@@ -35,7 +35,7 @@
    * Delete a specific post 
 
 #### Comments: 
-* `/api/comment`  
+* `/api/posts/postId/comment`  
   * Get all comments for a post
 
 * `/api/comment`  
