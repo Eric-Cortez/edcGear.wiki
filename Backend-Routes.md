@@ -42,8 +42,8 @@
 * `/api/comment/:commentId` 
   * View a specific comment  
 
-* `/api/comment/:commentId/edit` 
+* `/api/comment/:commentId` 
   * Edit a specific comment
 
-* `/api/comment/:commentId/delete` 
+* `/api/comment/:commentId` 
   * Delete a specific comment 
