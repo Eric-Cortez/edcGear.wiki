@@ -19,7 +19,7 @@
   * access user information for profile
 
 #### Posts: 
-* `/api/posts`  
+* `/api/posts/new`  
   * Create a new post 
 
 * `/api/post/:postId` 
