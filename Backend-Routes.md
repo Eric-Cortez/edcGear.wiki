@@ -38,7 +38,7 @@
 * `/api/posts/postId/comments`  
   * Get all comments for a post
 
-* `/api/posts/postId/comment`  
+* `/api/comment`  
   * Create a new comment 
 
 * `/api/comment/:commentId` 
