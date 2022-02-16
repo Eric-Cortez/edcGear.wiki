@@ -36,7 +36,7 @@
 
 #### Comments: 
 
-* `/api/posts/:postId/comment`  
+* `/api/comment`  
   * Create a new comment 
 
 * `/api/comment/:commentId` 
