@@ -19,6 +19,9 @@
   * access user information for profile
 
 #### Posts: 
+* `/api/posts/`  
+  * Get all posts
+
 * `/api/posts/new`  
   * Create a new post 
 
