@@ -35,6 +35,8 @@
    * Delete a specific post 
 
 #### Comments: 
+* `/api/comment`  
+  * Get all comments for a post
 
 * `/api/comment`  
   * Create a new comment 
