@@ -29,13 +29,13 @@
 * `/posts`  
   * Create a new post 
 
-* `/post/:postId` 
+* `/posts/:postId` 
   * View a specific post 
 
-* `/post/:postId/edit`
+* `/posts/:postId/edit`
   * Edit a specific post
 
-* `/post/:postId/delete`
+* `/posts/:postId/delete`
   * Delete a specific post 
 
 #### Comments: 
