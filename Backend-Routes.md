@@ -35,10 +35,10 @@
    * Delete a specific post 
 
 #### Comments: 
-* `/api/posts/postId/comment`  
+* `/api/posts/postId/comments`  
   * Get all comments for a post
 
-* `/api/comment`  
+* `/api/posts/postId/comment`  
   * Create a new comment 
 
 * `/api/comment/:commentId` 
