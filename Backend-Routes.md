@@ -31,7 +31,7 @@
 * `/api/post/:postId/edit`
   * Edit a specific post
 
-* `/api/post/:postId/delete`
+* `/api/post/:postId`
    * Delete a specific post 
 
 #### Comments: 
