@@ -22,13 +22,13 @@
 * `/api/posts/`  
   * Get all posts
 
-* `/api/posts/new`  
+* `/api/posts/`  
   * Create a new post 
 
 * `/api/post/:postId` 
   * View a specific post 
 
-* `/api/post/:postId/edit`
+* `/api/post/:postId`
   * Edit a specific post
 
 * `/api/post/:postId`
