@@ -5,12 +5,10 @@
 | Column Name    | Datatype      | Constraints      |
 |----------------|---------------|------------------|
 | id             | INTEGER       | PK, NOT NULL     |
-| username       | VARCHAR(50)   | NOT NULL, UNIQUE |
+| username       | VARCHAR(40)   | NOT NULL, UNIQUE |
 | email          | VARCHAR(255)  | NOT NULL, UNIQUE |
 | imageUrl       | VARCHAR(255)  | NOT NULL         |
-| hashedPassword | VARCHAR       | NOT NULL         |
-| createdAt      | TIMESTAMP     | NOT NULL         |
-| updatedAt      | TIMESTAMP     | NOT NULL         |
+| hashedPassword | VARCHAR(255)  | NOT NULL         |
 
 
 ## Posts
@@ -38,6 +36,10 @@
 * userId references users
 * postId references posts
 
+
+
+
+#(BONUS)
 ## Likes
 
 | column name | data type | details       |
