@@ -40,7 +40,7 @@
 
 
 
-#(BONUS)
+#BONUS
 ## Likes
 
 | column name | data type | details       |
