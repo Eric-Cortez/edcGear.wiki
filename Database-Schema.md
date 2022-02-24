@@ -1,4 +1,5 @@
-![db_schema](https://user-images.githubusercontent.com/80999718/153994720-d0975fb6-a2df-495b-9e44-d45a177f633f.png)
+![db_schema](https://user-images.githubusercontent.com/80999718/155590525-e341be2d-7c9f-465e-aa2d-af53045cb801.png)
+
 
 ## Users
 
