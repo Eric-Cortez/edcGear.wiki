@@ -19,8 +19,8 @@
 | userId      | INTEGER      | NOT NULL      |
 | imageUrl    | VARCHAR(255) | NOT NULL      |
 | body        | TEXT         |               |
-| createAt    | TIMESTAMP    | NOT NULL      |
-| updatedAt   | TIMESTAMP    | NOT NULL      |
+| createAt    | TIMESTAMP    | NULL          |
+| updatedAt   | TIMESTAMP    | NULL          |
 * userId references users
 
 ## Comments 
@@ -31,8 +31,8 @@
 | userId      | INTEGER   | NOT NULL      |
 | postId      | INTEGER   | NOT NULL      |
 | body        | TEXT      | NOT NULL      |
-| createAt    | TIMESTAMP | NOT NULL      |
-| updatedAt   | TIMESTAMP | NOT NULL      |
+| createAt    | TIMESTAMP | NULL          |
+| updatedAt   | TIMESTAMP | NULL          |
 * userId references users
 * postId references posts
 
